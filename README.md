@@ -49,4 +49,8 @@ A front-end clone of the YouTube homepage built using HTML and CSS. This project
 **Project Status:** Completed and responsive
 
 ## 🧑‍💻 Author  
-Developed by **[Nikunj Mehta](https://github.com/Nikunj-Mehta)** 🚀 
+
+**Nikunj Mehta**  
+
+- GitHub: [https://github.com/Nikunj-Mehta](https://github.com/Nikunj-Mehta)  
+- LinkedIn: [https://www.linkedin.com/in/nikunj-mehta-016a2a2b0/](https://www.linkedin.com/in/nikunj-mehta-016a2a2b0/) 
