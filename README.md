@@ -3,7 +3,7 @@
 A front-end clone of the YouTube homepage built using HTML and CSS. This project replicates the layout, design, and responsiveness of YouTube’s interface, providing hands-on experience with modern web layout techniques.
 
 ## 🔗 Live Demo
-[View Live Demo](https://nikunj-mehta.github.io/YouTubeClone/)
+[View Live Demo](https://nikunj-mehta.github.io/Media-Player-UI/)
 
 ## 🚀 Features
 - Homepage layout similar to YouTube
