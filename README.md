@@ -1,4 +1,4 @@
-# YouTube Clone
+# Media-Player-UI
 
 A front-end clone of the YouTube homepage built using HTML and CSS. This project replicates the layout, design, and responsiveness of YouTube’s interface, providing hands-on experience with modern web layout techniques.
 
